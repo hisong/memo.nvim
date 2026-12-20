@@ -16,8 +16,7 @@ Neovim 内で完結する Markdown メモ管理プラグインです。`fzf-lua`
 -- ~/.config/nvim/lua/plugins/memo.lua
 return {
   {
-    dir = "~/path/to/memo.nvim", -- Git リポジトリで管理する場合は "owner/memo.nvim" を指定
-    name = "memo.nvim",
+    "hisong/memo.nvim",
     dependencies = {
       "ibhagwan/fzf-lua",
     },
